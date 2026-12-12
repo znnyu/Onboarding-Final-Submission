@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Visual Studio temporary files
+.vs/
+.vscode/
+*.vsidx
+
+# Production build
+dist/
+dist-ssr/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
